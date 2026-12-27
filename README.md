@@ -32,6 +32,7 @@ Open Source
 * [RevitExportGltf](https://github.com/weiyu666/RevitExportGltf) - Export Revit models to glTF with material and texture handling.
 * [RevitIfcClassMap](https://github.com/jmirtsch/RevitIfcClassMap) - Mapping of IFC classes to Revit categories for import.
 * [rhino.inside-revit](https://github.com/mcneel/rhino.inside-revit) - Run Rhino and Grasshopper inside Revit.
+* [RVT-to-NWD](https://github.com/TripleS-BIM/RVT-to-NWD) - Batch export Revit models to Navisworks NWC and build NWD files at the same time, with ACC support. Revit 2022-2027.
 * [threejs-revit-exporter](https://github.com/CodeCavePro/threejs-revit-exporter) - Batch export Revit files to JSON scene format for Three.js.
 
 
@@ -54,6 +55,7 @@ Open Source
 * [LazyDetailComponent](https://github.com/PitPaf/LazyDetailComponent) - Detail component helper.
 * [mcp-servers-for-revit](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit) - Connect AI assistants to Revit through the Model Context Protocol.
 * [MyRevitAddins](https://github.com/shtirlitsDva/MyRevitAddins) - Collection of Revit add-ins.
+* [Point-Coordinates](https://github.com/TripleS-BIM/Point-Coordinates) - Real Easting/Northing of points, pile centres and footing corners in a schedule and Excel. Revit 2022-2027.
 * [pyApex](https://github.com/apex-project/pyApex) - Apex Project BIM utilities as a pyRevit extension.
 * [pyArchitect](https://github.com/romangolev/pyArchitect) - pyRevit extension for architecture, interior design, and coordination.
 * [pyByggstyrning.extension](https://github.com/byggstyrning/pyByggstyrning.extension) - pyRevit extension.

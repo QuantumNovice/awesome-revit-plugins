@@ -79,6 +79,11 @@
               "license": "MIT"
             },
             {
+              "name": "RVT-to-NWD",
+              "url": "https://github.com/TripleS-BIM/RVT-to-NWD",
+              "description": "Batch export Revit models to Navisworks NWC and build NWD files at the same time, with ACC support. Revit 2022-2027."
+            },
+            {
               "name": "threejs-revit-exporter",
               "url": "https://github.com/CodeCavePro/threejs-revit-exporter",
               "description": "Batch export Revit files to JSON scene format for Three.js.",
@@ -195,6 +200,11 @@
               "url": "https://github.com/shtirlitsDva/MyRevitAddins",
               "description": "Collection of Revit add-ins.",
               "license": "GPL-3.0"
+            },
+            {
+              "name": "Point-Coordinates",
+              "url": "https://github.com/TripleS-BIM/Point-Coordinates",
+              "description": "Real Easting/Northing of points, pile centres and footing corners in a schedule and Excel. Revit 2022-2027."
             },
             {
               "name": "pyApex",
