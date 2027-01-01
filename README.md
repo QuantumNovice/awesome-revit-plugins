@@ -153,6 +153,7 @@ Open Source
 
 Paid
 ----
+* [AEC Pilot](https://www.aecpilot.com/revit-mcp) - MCP server and chat panel that let Claude, ChatGPT and other AI clients read and edit the open model, plus Revit tools for model checks, parameters, rebar and batch export. Revit 2023 to 2027.
 * [BIMF Tools: Insert Pipe Penetrations](https://marketplace.autodesk.com/apps/f80471bb-eb7e-42ed-9fc3-34880f973dba) - Automate pipe penetration insertion with auto-sizing and quick placement.
 * [Blocks Plugin for Revit](https://www.blocksrvt.com/en/download) - Insert parametric furniture and decor families into Revit projects with one click. Includes a free tier.
 * [DiRootsOne](https://diroots.com/revit-plugins/dirootsone/) - Bundle of Revit tools for element filtering, parameter management, view and sheet automation, and spreadsheet-driven tables. Includes free tools.
